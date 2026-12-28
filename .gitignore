@@ -1,0 +1,41 @@
+# Unity generates these on import, build and test.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/[Cc]rashReports/
+*.log
+
+# Editor and operating system state
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.pdb
+*.opendb
+*.VC.db
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Local settings and signing material
+.env
+.env.*
+*.pem
+*.pfx
+*.keystore
+*.jks
+*.key

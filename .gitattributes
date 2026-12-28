@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.asset text whitespace=-blank-at-eol
+*.mat text whitespace=-blank-at-eol
+*.meta text whitespace=-blank-at-eol
+*.unity text whitespace=-blank-at-eol
